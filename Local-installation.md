@@ -6,9 +6,6 @@
 4. Create a **Gemfile** in your local repository root, containing the following:
 
 source "https://rubygems.org"
-
-gem "minima", "~> 2.5"
-
 gem "github-pages", "~> 231", group: :jekyll_plugins
 platforms :mingw, :x64_mingw, :mswin, :jruby do
   gem "tzinfo", ">= 1", "< 3"
