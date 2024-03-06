@@ -5,7 +5,7 @@
 3. Install**Bundler** (basically a package management tool for Ruby): https://bundler.io/
 4. Create a **Gemfile** in your local repository root, containing the following:
 
-`source "https://rubygems.org"
+source "https://rubygems.org"
 gem "minima", "~> 2.5"
 gem "github-pages", "~> 231", group: :jekyll_plugins
 platforms :mingw, :x64_mingw, :mswin, :jruby do
@@ -15,7 +15,7 @@ end
 gem "wdm", "~> 0.1.1", :platforms => [:mingw, :x64_mingw, :mswin]
 gem "http_parser.rb", "~> 0.6.0", :platforms => [:jruby]
 gem "just-the-docs"
-gem "webrick", "~> 1.8"`
+gem "webrick", "~> 1.8"
 
 
 5. Execute the command **bundle** in your repository root. If any problems arise, please document them here as you fix them.
