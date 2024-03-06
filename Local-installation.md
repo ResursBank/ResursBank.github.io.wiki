@@ -5,9 +5,11 @@
 3. Install**Bundler** (basically a package management tool for Ruby): https://bundler.io/
 4. Create a **Gemfile** in your local repository root, containing the following:
 
-    source "https://rubygems.org"
-    gem "github-pages", "~> 231", group: :jekyll_plugins
-    platforms :mingw, :x64_mingw, :mswin, :jruby do
+**NOTE** Open this document in edit mode to copy the code below, wiki would let me format properly and I gave up.
+
+source "https://rubygems.org"
+gem "github-pages", "~> 231", group: :jekyll_plugins
+platforms :mingw, :x64_mingw, :mswin, :jruby do
   gem "tzinfo", ">= 1", "< 3"
   gem "tzinfo-data"
 end
